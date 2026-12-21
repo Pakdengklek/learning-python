@@ -1,26 +1,26 @@
-# Rencana Intensif Python 5 Hari
+# Roadmap 7 Hari: Python untuk Machine Learning
 
-Rencana ini memadatkan materi inti dari [30 Days of Python](https://github.com/Pakdengklek/learning-python) menjadi lima hari belajar intensif. Targetnya bukan sekadar membaca seluruh materi, melainkan mampu menulis, menjalankan, men-debug, dan menyelesaikan proyek kecil dengan Python.
+Roadmap ini mengadaptasi materi dari [learning-python](https://github.com/Pakdengklek/learning-python) agar tujuan belajarnya jelas: memahami fondasi Python dan membangun model machine learning pertama menggunakan scikit-learn.
 
-**Asumsi:** pemula, tersedia sekitar 8–10 jam fokus per hari. Jika sudah pernah coding, lewati latihan dasar setelah memastikan bisa mengerjakannya tanpa melihat contoh.
+Materi repository menjadi fondasi Python, file, package, statistik, NumPy, dan Pandas. Repository belum menyediakan kurikulum machine learning lengkap; karena itu Hari 6–7 dilengkapi materi ML tambahan dari dokumentasi resmi.
 
-## Cara belajar setiap hari
+**Asumsi:** pemula Python, punya waktu luang, dan belajar 6–8 jam fokus per hari. Ini sprint pengenalan, bukan jaminan menjadi ahli ML dalam seminggu. Jika belum paham, tambah waktu sebelum lanjut.
 
-Gunakan siklus berikut (sekitar 8–10 jam termasuk jeda):
+## Pola belajar harian
 
-1. **Pelajari konsep — 2 jam:** baca materi repositori dan ketik ulang contoh.
-2. **Latihan terpandu — 2 jam:** ubah contoh, prediksi output sebelum menjalankan kode.
-3. **Latihan mandiri — 2–3 jam:** kerjakan soal tanpa menyalin solusi.
-4. **Proyek mini — 1–2 jam:** gabungkan materi hari itu dengan materi sebelumnya.
-5. **Ulasan — 30 menit:** tulis ringkasan, catat error, dan ulangi bagian yang belum lancar.
+1. Konsep dan membaca materi: 1,5 jam.
+2. Coding mengikuti contoh dan mengubahnya: 1,5 jam.
+3. Latihan mandiri tanpa menyalin: 2 jam.
+4. Mini project: 1–2 jam.
+5. Review dan catatan: 30 menit.
 
-Istirahat 10–15 menit setiap 50–60 menit. Jangan mengejar jam belajar dengan membaca pasif; utamakan mengetik kode dan memecahkan masalah.
+Ambil jeda 10–15 menit setiap 50–60 menit. Utamakan latihan aktif, bukan membaca pasif.
 
 ---
 
-## Hari 1 — Fondasi, tipe data, dan alur program
+## Hari 1 — Dasar Python dan cara berpikir komputasional
 
-**Materi repositori:**
+**Materi repository:**
 - [Day 1 — Introduction](./readme.md)
 - [Day 2 — Variables & Built-in Functions](./02_Day_Variables_builtin_functions/02_variables_builtin_functions.md)
 - [Day 3 — Operators](./03_Day_Operators/03_operators.md)
@@ -30,29 +30,23 @@ Istirahat 10–15 menit setiap 50–60 menit. Jangan mengejar jam belajar dengan
 - [Day 7 — Sets](./07_Day_Sets/07_sets.md)
 - [Day 8 — Dictionaries](./08_Day_Dictionaries/08_dictionaries.md)
 
-**Kuasai:**
-- Menjalankan Python dan file `.py`, variabel, `print()`, `input()`, komentar.
-- `int`, `float`, `str`, `bool`; konversi tipe dan `type()`.
-- Operator aritmetika, perbandingan, logika, dan assignment.
-- String: indexing, slicing, method umum, f-string.
-- List, tuple, set, dictionary: membuat, membaca, mengubah, dan iterasi dasar.
+**Fokus untuk ML:** menjalankan Python dan file .py; variabel dan tipe data; operator; string; list, tuple, set, dictionary; indexing, slicing, dan iterasi. Pahami bahwa dataset tersusun dari baris, kolom, fitur, dan target.
 
-**Latihan wajib:**
-1. Buat kalkulator dua angka untuk tambah, kurang, kali, dan bagi.
-2. Buat program biodata yang menerima input lalu menampilkan kalimat dengan f-string.
-3. Simpan daftar belanja dalam list; tambah, hapus, cari, dan urutkan item.
-4. Buat dictionary profil dengan minimal lima key dan tampilkan isinya.
-5. Jelaskan kapan memilih list, tuple, set, atau dictionary.
+**Latihan:**
+1. Buat program yang menerima beberapa nilai lalu menghitung rata-rata.
+2. Buat list angka dan hitung jumlah, minimum, maksimum, dan rata-rata.
+3. Buat dictionary yang merepresentasikan satu baris data (umur, jam belajar, nilai).
+4. Ambil nilai tertentu menggunakan indexing dan slicing.
+5. Konversi string angka ke numerik dan tangani input tidak valid.
 
-**Proyek mini:** program pencatat pengeluaran sederhana: input nama transaksi dan nominal, simpan beberapa transaksi, lalu tampilkan total dan rata-rata.
-
-**Syarat lanjut:** bisa menulis program sederhana menggunakan beberapa tipe data tanpa menyalin contoh.
+**Mini project:** analisis nilai kelas dari list dictionary. Tampilkan rata-rata kelas, nilai tertinggi, dan siswa yang nilainya di atas rata-rata.
+**Checkpoint:** mampu membuat program kecil dari file kosong dan menjelaskan tipe data yang dipilih.
 
 ---
 
-## Hari 2 — Logika, perulangan, fungsi, dan pemecahan masalah
+## Hari 2 — Logika, perulangan, fungsi, dan debugging
 
-**Materi repositori:**
+**Materi repository:**
 - [Day 9 — Conditionals](./09_Day_Conditionals/09_conditionals.md)
 - [Day 10 — Loops](./10_Day_Loops/10_loops.md)
 - [Day 11 — Functions](./11_Day_Functions/11_functions.md)
@@ -61,30 +55,23 @@ Istirahat 10–15 menit setiap 50–60 menit. Jangan mengejar jam belajar dengan
 - [Day 14 — Higher Order Functions](./14_Day_Higher_order_functions/14_higher_order_functions.md)
 - [Day 15 — Python Type Errors](./15_Day_Python_type_errors/15_python_type_errors.md)
 
-**Kuasai:**
-- `if/elif/else`, operator boolean, kondisi bersarang.
-- `for`, `while`, `range()`, `break`, `continue`.
-- Fungsi, parameter, argumen, return, default argument, scope.
-- Import module dan penggunaan module standar seperti `math`, `random`, dan `datetime`.
-- List comprehension secukupnya; pahami kode biasa lebih dahulu.
-- Membaca traceback dan membedakan kesalahan sintaks, tipe, nama, dan nilai.
+**Fokus untuk ML:** kondisi dan loop untuk memproses data; fungsi reusable; module/import; debugging traceback dan kesalahan tipe/indeks/nama; list comprehension dasar.
 
-**Latihan wajib:**
-1. Buat pemeriksa bilangan ganjil/genap dan positif/negatif.
-2. Buat permainan tebak angka dengan batas percobaan.
-3. Buat fungsi untuk menghitung faktorial, nilai rata-rata, dan nilai terbesar.
-4. Buat fungsi validasi input agar program tidak menerima nominal negatif.
-5. Pecah program menjadi beberapa fungsi kecil dan impor satu fungsi dari file lain.
+**Latihan:**
+1. Buat fungsi mean(values) untuk menghitung rata-rata.
+2. Buat fungsi untuk menghitung jumlah nilai kosong atau invalid.
+3. Gunakan loop untuk menormalisasi angka dengan rumus (x - min) / (max - min); tangani kasus semua nilai sama.
+4. Buat fungsi yang membagi data menjadi dua kelompok berdasarkan ambang.
+5. Pecah program Hari 1 menjadi fungsi-fungsi kecil dan uji beberapa input.
 
-**Proyek mini:** aplikasi kuis terminal dengan minimal 10 pertanyaan, skor, validasi jawaban, dan ringkasan hasil.
-
-**Syarat lanjut:** mampu memecah masalah menjadi fungsi-fungsi kecil dan menjelaskan alur program.
+**Mini project:** program ringkasan dataset kecil: jumlah baris, rata-rata, minimum, maksimum, dan jumlah nilai yang memenuhi kondisi.
+**Checkpoint:** mampu menulis fungsi reusable, memvalidasi input, dan memperbaiki error umum.
 
 ---
 
-## Hari 3 — File, error handling, OOP, dan lingkungan kerja
+## Hari 3 — File, package, environment, dan OOP secukupnya
 
-**Materi repositori:**
+**Materi repository:**
 - [Day 16 — Date & Time](./16_Day_Python_date_time/16_python_datetime.md)
 - [Day 17 — Exception Handling](./17_Day_Exception_handling/17_exception_handling.md)
 - [Day 19 — File Handling](./19_Day_File_handling/19_file_handling.md)
@@ -92,110 +79,180 @@ Istirahat 10–15 menit setiap 50–60 menit. Jangan mengejar jam belajar dengan
 - [Day 21 — Classes and Objects](./21_Day_Classes_and_objects/21_classes_and_objects.md)
 - [Day 23 — Virtual Environment](./23_Day_Virtual_environment/23_virtual_environment.md)
 
-**Tambahan yang dipelajari bila waktu cukup:**
-- [Day 18 — Regular Expressions](./18_Day_Regular_expressions/18_regular_expressions.md)
+Materi pilihan: [Day 18 — Regular Expressions](./18_Day_Regular_expressions/18_regular_expressions.md), cukup dipindai.
 
-**Kuasai:**
-- Membaca dan menulis file teks; dasar CSV dan JSON.
-- `try/except/else/finally` dan validasi data.
-- Tanggal/waktu dengan `datetime`.
-- Class, object, attribute, method, constructor, dan inheritance dasar.
-- Instalasi package dengan `pip`, serta virtual environment.
+**Fokus untuk ML:** membaca/menulis CSV dan JSON; exception handling; virtual environment; pip; Jupyter Notebook/JupyterLab; OOP dasar saja.
 
-**Latihan wajib:**
-1. Simpan dan baca kembali daftar tugas dari file.
-2. Simpan data transaksi sebagai JSON, lalu muat lagi saat program dibuka.
-3. Tangani input salah dan file yang tidak ditemukan tanpa membuat program crash.
-4. Buat class `Book` atau `Student` dengan atribut dan method yang relevan.
-5. Buat virtual environment dan instal satu package pihak ketiga.
+**Setup environment:**
 
-**Proyek mini:** aplikasi manajemen tugas terminal. Fitur: tambah, lihat, tandai selesai, hapus, dan simpan tugas ke JSON sehingga data tetap ada setelah program ditutup.
+    python -m venv .venv
+    # Windows PowerShell:
+    .venv\\Scripts\\Activate.ps1
+    # macOS/Linux:
+    source .venv/bin/activate
+    python -m pip install --upgrade pip
+    python -m pip install jupyter numpy pandas matplotlib seaborn scikit-learn
+    jupyter lab
 
-**Syarat lanjut:** proyek bisa dijalankan ulang tanpa kehilangan data dan menangani input yang keliru.
+**Latihan:** baca CSV dan tampilkan beberapa baris; simpan dan muat JSON; tangani file tidak ditemukan; buat notebook dengan penjelasan Markdown; simpan dependensi ke requirements.txt.
 
----
-
-## Hari 4 — Data, API, dan pengolahan informasi
-
-**Materi repositori:**
-- [Day 24 — Statistics](./24_Day_Statistics/24_statistics.md)
-- [Day 25 — Pandas](./25_Day_Pandas/25_pandas.md)
-- [Day 26 — Python Web](./26_Day_Python_web/26_python_web.md)
-- [Day 28 — API](./28_Day_API/28_API.md)
-
-**Materi pilihan / pengayaan:**
-- [Day 22 — Web Scraping](./22_Day_Web_scraping/22_web_scraping.md)
-- [Day 27 — Python with MongoDB](./27_Day_Python_with_mongodb/27_python_with_mongodb.md)
-
-**Kuasai:**
-- Statistik dasar: mean, median, modus, rentang.
-- Dasar NumPy/Pandas: Series, DataFrame, membaca CSV, memilih kolom/baris, filter, missing values, agregasi.
-- Konsep HTTP, request/response, JSON, status code, dan pemanggilan API.
-- Dasar web Python sesuai kebutuhan; jangan habiskan waktu pada framework sebelum fondasi kuat.
-
-**Latihan wajib:**
-1. Baca dataset CSV sederhana dengan Pandas.
-2. Periksa data kosong, tipe kolom, dan statistik deskriptif.
-3. Filter data berdasarkan kondisi dan kelompokkan untuk menghitung agregasi.
-4. Panggil API publik, periksa status respons, lalu olah JSON.
-5. Simpan hasil pengolahan ke CSV.
-
-**Proyek mini:** analisis dataset sederhana (misalnya pengeluaran atau nilai siswa). Buat minimal tiga temuan berbasis data dan ekspor tabel hasilnya.
-
-**Syarat lanjut:** dapat mengambil data, membersihkan bagian sederhana, menganalisis, dan menjelaskan hasilnya.
+**Mini project:** buat pipeline yang membaca CSV, memeriksa kolom wajib, menangani data invalid, dan menyimpan data bersih.
+**Checkpoint:** mampu membuat environment terisolasi, memasang library, membaca CSV, dan menjalankan notebook.
 
 ---
 
-## Hari 5 — Integrasi, pengujian, dan proyek akhir
+## Hari 4 — NumPy dan matematika inti untuk ML
 
-**Materi repositori:**
-- [Day 29 — Building API](./29_Day_Building_API/29_building_API.md)
-- [Day 30 — Conclusions](./30_Day_Conclusions/30_conclusions.md)
+**Materi repository:** [NumPy notes](./numpy.md) dan [Day 24 — Statistics](./24_Day_Statistics/24_statistics.md).
 
-Hari ini bukan hari untuk menambah banyak teori. Gunakan untuk menggabungkan kemampuan dan membangun satu proyek yang selesai.
+**Fokus:** array, shape, dimension, dtype, indexing, slicing, vectorization, operasi element-wise, broadcasting dasar; mean, median, variance, standard deviation, quantile; scalar, vector, matrix, dot product, transpose; probabilitas dan sampling; skala fitur.
 
-**Pilih satu proyek akhir:**
-1. **Expense tracker:** CRUD transaksi, kategori, total per kategori, penyimpanan JSON/CSV, dan laporan.
-2. **Student grade manager:** data siswa, nilai, rata-rata, peringkat, dan ekspor CSV.
-3. **API data explorer:** ambil data dari API publik, tangani error, simpan hasil, dan tampilkan ringkasan.
-4. **Task manager:** CRUD tugas, prioritas, tenggat, status, dan penyimpanan permanen.
+**Latihan:**
+1. Buat array 1D dan 2D; periksa shape, ndim, dan dtype.
+2. Hitung mean, median, standard deviation, minimum, dan maksimum.
+3. Lakukan operasi element-wise tanpa loop Python.
+4. Hitung dot product dua vector dan perkalian matrix sederhana.
+5. Buat data acak dengan seed tetap dan hitung statistiknya.
+6. Normalisasi satu kolom numerik dan jelaskan perubahannya.
 
-**Kriteria proyek:**
-- Kode dibagi ke fungsi atau class yang masuk akal.
-- Input divalidasi dan error umum ditangani.
-- Data dapat disimpan dan dimuat kembali.
-- Ada README berisi tujuan, cara instalasi, cara menjalankan, dan contoh penggunaan.
-- Uji minimal lima skenario: input valid, input tidak valid, data kosong, data tidak ditemukan, dan operasi normal.
-- Buat commit Git yang bermakna jika menggunakan Git.
-
-**Jadwal hari kelima:**
-- 1 jam: rancang fitur dan struktur program.
-- 3–4 jam: implementasi fitur inti.
-- 1–2 jam: pengujian dan perbaikan bug.
-- 1 jam: README dan rapikan kode.
-- 30 menit: demo ulang dari awal tanpa mengikuti tutorial.
+**Mini project:** simulasi dataset nilai dan jam belajar. Gunakan NumPy untuk statistik dan korelasi sederhana.
+**Checkpoint:** nyaman membaca shape array dan memahami operasi pada angka, vector, dan matrix.
 
 ---
 
-## Materi yang diprioritaskan dan yang boleh ditunda
+## Hari 5 — Pandas, eksplorasi data, dan visualisasi
 
-**Wajib untuk fondasi:** variabel, tipe data, operator, string, collection, kondisi, loop, fungsi, module, debugging, file, exception, OOP dasar, virtual environment, Pandas dasar, dan API dasar.
+**Materi repository:** [Day 25 — Pandas](./25_Day_Pandas/25_pandas.md), ulangi [Day 24 — Statistics](./24_Day_Statistics/24_statistics.md) bila perlu.
 
-**Tunda jika waktu terbatas:** regular expression lanjutan, higher-order function yang kompleks, web scraping, MongoDB, dan pembangunan API web lengkap. Materi ini berguna, tetapi tidak sepenting kemampuan dasar menulis program yang benar dan terstruktur.
+**Materi tambahan:** Matplotlib dan Seaborn untuk visualisasi.
 
-## Checklist kelulusan mandiri
+**Fokus:** Series dan DataFrame; membaca CSV; head, info, describe, shape; memilih kolom/baris; filtering, sorting, groupby; missing values, duplikasi, tipe data, outlier sederhana; histogram, scatter plot, box plot, heatmap korelasi; fitur X dan target y; data leakage.
 
-Sebelum menyatakan selesai, pastikan bisa melakukan hal-hal berikut tanpa menyalin tutorial:
+**Latihan:**
+1. Ambil dataset tabular publik dengan kolom numerik dan kategorikal.
+2. Periksa tipe data, missing values, duplikasi, dan distribusi target.
+3. Buat tiga grafik dan tulis satu insight dari tiap grafik.
+4. Pilih fitur yang masuk akal untuk memprediksi target.
+5. Identifikasi kolom yang berpotensi membocorkan jawaban.
 
-- [ ] Menulis program Python dari file kosong.
-- [ ] Menggunakan list dan dictionary untuk mengelola data.
-- [ ] Menggunakan kondisi, loop, dan fungsi untuk menyelesaikan masalah.
-- [ ] Membaca traceback dan memperbaiki error umum.
-- [ ] Membaca/menulis JSON atau CSV.
-- [ ] Membuat class sederhana.
-- [ ] Menggunakan virtual environment dan menginstal package.
-- [ ] Mengolah CSV dengan Pandas.
-- [ ] Memanggil API dan menangani respons gagal.
-- [ ] Menyelesaikan satu proyek dengan README dan pengujian dasar.
+**Mini project:** EDA pada dataset Titanic atau dataset hasil belajar. Catat pertanyaan, temuan, dan keputusan pembersihan data dalam notebook.
+**Checkpoint:** mampu menjelaskan isi dataset, kualitas data, distribusi fitur/target, dan fitur yang akan digunakan.
 
-**Catatan penting:** lima hari cukup untuk membangun fondasi intensif jika benar-benar fokus, tetapi tidak menjamin penguasaan seluruh ekosistem Python. Setelah lima hari, lanjutkan dengan mengembangkan proyek, membaca dokumentasi, dan mengerjakan soal secara rutin.
+---
+
+## Hari 6 — Dasar machine learning dengan scikit-learn
+
+**Materi repository pendukung:** [Statistics](./24_Day_Statistics/24_statistics.md), [Pandas](./25_Day_Pandas/25_pandas.md), [Package Manager](./20_Day_Python_package_manager/20_python_package_manager.md), dan [Virtual Environment](./23_Day_Virtual_environment/23_virtual_environment.md).
+
+**Materi ML tambahan:** supervised vs unsupervised learning; regression vs classification; features (X), target (y), train/test; baseline; train_test_split; preprocessing; fit/predict; Linear Regression, Logistic Regression, Decision Tree; metrik MAE, MSE/RMSE, R², accuracy, precision, recall, F1, confusion matrix; overfitting, underfitting, generalisasi, dan data leakage.
+
+**Contoh alur regresi pertama:**
+
+    from sklearn.datasets import load_diabetes
+    from sklearn.model_selection import train_test_split
+    from sklearn.linear_model import LinearRegression
+    from sklearn.metrics import mean_absolute_error, r2_score
+
+    data = load_diabetes(as_frame=True)
+    X = data.data
+    y = data.target
+    X_train, X_test, y_train, y_test = train_test_split(
+        X, y, test_size=0.2, random_state=42
+    )
+    model = LinearRegression()
+    model.fit(X_train, y_train)
+    predictions = model.predict(X_test)
+    print('MAE:', mean_absolute_error(y_test, predictions))
+    print('R2:', r2_score(y_test, predictions))
+
+**Latihan:** jalankan contoh dan jelaskan tiap tahap; ubah test_size; bandingkan Linear Regression dan Decision Tree Regressor; untuk klasifikasi gunakan Logistic Regression dan confusion matrix; jelaskan mengapa test set tidak boleh dipakai untuk melatih model.
+
+**Mini project:** pilih dataset bawaan scikit-learn, tentukan regresi atau klasifikasi, buat baseline, latih dua model, dan bandingkan metrik yang sesuai.
+**Checkpoint:** mampu menjalankan split → fit → predict → evaluate dan menjelaskan arti metrik.
+
+---
+
+## Hari 7 — Proyek machine learning end-to-end pertama
+
+Pilih satu proyek, jangan mengejar banyak algoritma:
+1. Prediksi nilai numerik atau biaya (regression).
+2. Klasifikasi spesies bunga Iris.
+3. Klasifikasi Titanic untuk memprediksi survival.
+4. Prediksi churn sederhana jika menemukan dataset yang sesuai.
+
+**Langkah proyek:**
+1. Tulis pertanyaan dan definisi target.
+2. Muat data dengan Pandas; pahami ukuran, tipe kolom, missing values, dan distribusi target.
+3. Pisahkan train/test sebelum mempelajari parameter preprocessing dari data.
+4. Tentukan fitur numerik dan kategorikal.
+5. Gunakan SimpleImputer dan StandardScaler untuk fitur numerik; OneHotEncoder untuk kategorikal bila perlu.
+6. Gabungkan preprocessing dan model menggunakan Pipeline dan ColumnTransformer.
+7. Latih baseline dan satu model pembanding.
+8. Evaluasi pada test set dengan metrik yang sesuai.
+9. Tinjau kesalahan model dan tulis keterbatasan.
+10. Simpan notebook dan README; jangan menilai model dari satu angka saja.
+
+**Contoh pola pipeline untuk data campuran:**
+
+    from sklearn.compose import ColumnTransformer
+    from sklearn.impute import SimpleImputer
+    from sklearn.pipeline import Pipeline
+    from sklearn.preprocessing import OneHotEncoder, StandardScaler
+    from sklearn.linear_model import LogisticRegression
+
+    numeric_features = ['age', 'fare']
+    categorical_features = ['sex', 'embarked']
+    numeric_pipeline = Pipeline([
+        ('imputer', SimpleImputer(strategy='median')),
+        ('scaler', StandardScaler()),
+    ])
+    categorical_pipeline = Pipeline([
+        ('imputer', SimpleImputer(strategy='most_frequent')),
+        ('onehot', OneHotEncoder(handle_unknown='ignore')),
+    ])
+    preprocessor = ColumnTransformer([
+        ('num', numeric_pipeline, numeric_features),
+        ('cat', categorical_pipeline, categorical_features),
+    ])
+    model = Pipeline([
+        ('preprocess', preprocessor),
+        ('classifier', LogisticRegression(max_iter=1000)),
+    ])
+
+Contoh ini menunjukkan struktur umum. Sesuaikan nama kolom, target, dan metrik dengan dataset yang digunakan.
+
+**Kriteria selesai:** notebook berjalan dari atas ke bawah; ada EDA; train/test split benar; tidak ada data leakage; ada baseline, model, dan metrik; ada analisis kesalahan dan keterbatasan; README menjelaskan tujuan, dataset, cara menjalankan, dan hasil; Anda dapat menjelaskan kode.
+
+---
+
+## Prioritas materi
+
+**Jangan dilewati:** Python dasar, kondisi/loop/fungsi, debugging, CSV, environment, NumPy, statistik, Pandas, EDA, train/test split, evaluasi, dan pipeline dasar.
+
+**Boleh ditunda:** web development (Day 26), MongoDB (Day 27), API building (Day 29), web scraping (Day 22), regular expression lanjutan (Day 18), dan OOP kompleks. Materi tersebut berguna untuk jalur lain, tetapi bukan prasyarat awal ML tabular.
+
+## Referensi tambahan untuk ML
+
+Repository ini kuat untuk fondasi Python dan data, tetapi tidak membahas ML mendalam. Lengkapi Hari 6–7 dengan dokumentasi resmi:
+- [scikit-learn — Getting Started](https://scikit-learn.org/stable/getting_started.html)
+- [scikit-learn — User Guide](https://scikit-learn.org/stable/user_guide.html)
+- [NumPy — Learn](https://numpy.org/learn/)
+- [Pandas — Getting Started](https://pandas.pydata.org/docs/getting_started/index.html)
+- [Matplotlib — Tutorials](https://matplotlib.org/stable/tutorials/index.html)
+
+## Checklist akhir
+
+- [ ] Saya bisa menulis fungsi Python tanpa menyalin tutorial.
+- [ ] Saya memahami list, dictionary, loop, fungsi, dan error umum.
+- [ ] Saya bisa membuat virtual environment dan memasang package.
+- [ ] Saya bisa membaca dan membersihkan CSV dengan Pandas.
+- [ ] Saya memahami array, shape, dan operasi dasar NumPy.
+- [ ] Saya memahami mean, variance, standard deviation, dan korelasi.
+- [ ] Saya bisa membuat visualisasi eksplorasi data.
+- [ ] Saya bisa memisahkan fitur dan target.
+- [ ] Saya bisa melatih model dengan scikit-learn.
+- [ ] Saya bisa memilih metrik evaluasi sesuai masalah.
+- [ ] Saya memahami overfitting dan data leakage.
+- [ ] Saya menyelesaikan satu proyek ML dan mampu menjelaskan hasilnya.
+
+**Langkah setelah 7 hari:** lanjutkan aljabar linear, probabilitas, cross-validation, feature engineering, hyperparameter tuning, dan model lain. Setelah nyaman dengan ML klasik, lanjutkan ke deep learning menggunakan PyTorch.
